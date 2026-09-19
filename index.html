@@ -3,11 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Social Media Manager — Grow Your Brand</title>
-  <meta name="description" content="Content, strategy, and growth for brands on social media." />
+  <title>Josh — Social Media &amp; Content Strategist</title>
+  <meta name="description" content="Social Media &amp; Content Strategist helping businesses, organisations, and founders build online presence through content strategy, social media management, and short-form content." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function() {
+      var saved = localStorage.getItem("theme");
+      if (saved) {
+        document.documentElement.setAttribute("data-theme", saved);
+      } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) {
+        document.documentElement.setAttribute("data-theme", "light");
+      } else {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -42,263 +54,664 @@
     <span class="particle" style="--x: 60%; --y: 11%; --s: 4px; --dur: 27s; --delay: -20s"></span>
     <span class="particle" style="--x: 44%; --y: 86%; --s: 3px; --dur: 40s; --delay: -2s"></span>
     <span class="particle" style="--x: 17%; --y: 14%; --s: 5px; --dur: 33s; --delay: -27s"></span>
+    <span class="particle" style="--x: 1%; --y: 72%; --s: 3px; --dur: 39s; --delay: -8s"></span>
+    <span class="particle" style="--x: 9%; --y: 42%; --s: 2px; --dur: 47s; --delay: -31s"></span>
+    <span class="particle" style="--x: 14%; --y: 55%; --s: 4px; --dur: 23s; --delay: -1s"></span>
+    <span class="particle" style="--x: 21%; --y: 28%; --s: 6px; --dur: 35s; --delay: -19s"></span>
+    <span class="particle" style="--x: 24%; --y: 76%; --s: 2px; --dur: 41s; --delay: -12s"></span>
+    <span class="particle" style="--x: 31%; --y: 17%; --s: 3px; --dur: 29s; --delay: -5s"></span>
+    <span class="particle" style="--x: 35%; --y: 49%; --s: 5px; --dur: 44s; --delay: -22s"></span>
+    <span class="particle" style="--x: 40%; --y: 71%; --s: 2px; --dur: 26s; --delay: -14s"></span>
+    <span class="particle" style="--x: 43%; --y: 12%; --s: 4px; --dur: 38s; --delay: -9s"></span>
+    <span class="particle" style="--x: 47%; --y: 55%; --s: 3px; --dur: 32s; --delay: -26s"></span>
+    <span class="particle" style="--x: 50%; --y: 98%; --s: 7px; --dur: 21s; --delay: -3s"></span>
+    <span class="particle" style="--x: 53%; --y: 66%; --s: 2px; --dur: 45s; --delay: -17s"></span>
+    <span class="particle" style="--x: 57%; --y: 29%; --s: 4px; --dur: 34s; --delay: -11s"></span>
+    <span class="particle" style="--x: 61%; --y: 47%; --s: 3px; --dur: 40s; --delay: -29s"></span>
+    <span class="particle" style="--x: 64%; --y: 88%; --s: 5px; --dur: 27s; --delay: -6s"></span>
+    <span class="particle" style="--x: 68%; --y: 5%; --s: 2px; --dur: 48s; --delay: -33s"></span>
+    <span class="particle" style="--x: 71%; --y: 54%; --s: 4px; --dur: 30s; --delay: -15s"></span>
+    <span class="particle" style="--x: 74%; --y: 26%; --s: 3px; --dur: 36s; --delay: -7s"></span>
+    <span class="particle" style="--x: 78%; --y: 93%; --s: 6px; --dur: 24s; --delay: -21s"></span>
+    <span class="particle" style="--x: 82%; --y: 59%; --s: 2px; --dur: 42s; --delay: -4s"></span>
+    <span class="particle" style="--x: 86%; --y: 34%; --s: 4px; --dur: 31s; --delay: -18s"></span>
+    <span class="particle" style="--x: 89%; --y: 15%; --s: 3px; --dur: 37s; --delay: -10s"></span>
+    <span class="particle" style="--x: 93%; --y: 64%; --s: 5px; --dur: 28s; --delay: -23s"></span>
+    <span class="particle" style="--x: 97%; --y: 41%; --s: 2px; --dur: 46s; --delay: -2s"></span>
+    <span class="particle" style="--x: 6%; --y: 25%; --s: 4px; --dur: 33s; --delay: -16s"></span>
+    <span class="particle" style="--x: 12%; --y: 98%; --s: 3px; --dur: 25s; --delay: -28s"></span>
+    <span class="particle" style="--x: 36%; --y: 92%; --s: 2px; --dur: 43s; --delay: -13s"></span>
+    <span class="particle" style="--x: 59%; --y: 36%; --s: 5px; --dur: 35s; --delay: -20s"></span>
+    <span class="particle" style="--x: 85%; --y: 52%; --s: 3px; --dur: 29s; --delay: -8s"></span>
+    <span class="particle" style="--x: 2%; --y: 11%; --s: 4px; --dur: 38s; --delay: -24s"></span>
+    <span class="particle" style="--x: 98%; --y: 83%; --s: 2px; --dur: 44s; --delay: -5s"></span>
   </div>
+
   <header class="site-header">
     <div class="nav-inner">
       <a class="logo" href="#home">JOSH</a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
       <nav class="nav-links" id="primary-nav" aria-label="Primary">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#portfolio">Work</a>
         <a href="#contact">Contact</a>
+        <a class="nav-links-resume" href="resume.pdf" download>Download Resume</a>
       </nav>
-      <a class="nav-resume" href="resume.pdf" download>Download resume</a>
+      <div class="nav-actions">
+        <div class="nav-socials" aria-label="Social media links">
+          <a class="nav-social-link" href="https://x.com/buildwithjoshy" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X (buildwithjoshy)" title="Twitter / X: @buildwithjoshy">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          <a class="nav-social-link" href="https://instagram.com/_buildwithjosh" target="_blank" rel="noopener noreferrer" aria-label="Instagram (_buildwithjosh)" title="Instagram: @_buildwithjosh">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+            </svg>
+          </a>
+          <a class="nav-social-link" href="https://www.linkedin.com/in/joshua-adesanwo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (Adesanwo Joshua Olusegun)" title="LinkedIn: Adesanwo Joshua Olusegun">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.64 1.64 0 1 0 0-3.28 1.64 1.64 0 0 0 0 3.28m1.39 9.74v-8.37H5.07v8.37h2.78z"/>
+            </svg>
+          </a>
+        </div>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a class="nav-resume" href="resume.pdf" download>Download Resume</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
   </header>
 
   <section id="home" class="hero" aria-label="Home">
+    <div class="hero__ambient" aria-hidden="true">
+      <span class="hero-glow hero-glow--warm"></span>
+      <span class="hero-glow hero-glow--cool"></span>
+    </div>
     <div class="wrap">
       <div class="hero__grid">
         <div class="hero__inner">
-          <h1 class="hero__title">I help <span class="hero__highlight">brands grow</span> on <span class="hero__highlight">social media</span> with content that converts</h1>
-          <p class="hero__lede">Social Media Manager focused on strategy, short-form content, and measurable growth for service brands, founders, and local businesses.</p>
-          <p class="hero__angles" aria-hidden="true">
-            <span class="hero__type" id="hero-type"></span><span class="hero__cursor"></span>
-          </p>
-          <p class="visually-hidden">
-            Social Media Strategist. Turning content into clients. Helping brands get seen. Growth systems that scale. No fluff. Just results.
-          </p>
+          <h1 class="hero__title">I build content strategies that make brands <br class="hero__br" /><span class="hero__highlight">visible, credible, and memorable.</span></h1>
+          <p class="hero__role">Social Media &amp; Content Strategist.</p>
+          <p class="hero__desc">Strategy, content, and social media for brands that want to be seen and remembered.</p>
           <div class="hero__actions">
-            <a class="btn btn--hero" href="#portfolio">Check out my results</a>
-            <a class="hero__link" href="#about">Learn more</a>
+            <a class="btn btn--hero" href="#portfolio">View My Work</a>
+            <a class="hero__link" href="#contact">Let's Work Together</a>
           </div>
         </div>
-        <div class="hero__card" aria-hidden="true">
-          <span class="hero__ring"></span>
-          <img class="hero__portrait" src="assets/josh-portrait.jpg" alt="Portrait of Josh" />
+        <div class="hero__card-wrapper">
+          <!-- Hanging Lanyard Strap & Clasp -->
+          <div class="hero__lanyard" aria-hidden="true">
+            <div class="hero__strap"></div>
+            <div class="hero__clasp">
+              <span class="hero__clasp-ring"></span>
+              <span class="hero__clasp-clip"></span>
+            </div>
+          </div>
+
+          <!-- Interactive Dropping, Flipping & Swinging Card -->
+          <div class="hero__badge-card" id="heroBadgeCard" role="button" tabindex="0" aria-label="Josh Adesanwo — ID Pass #001" title="Josh Adesanwo — ID Pass #001">
+            <div class="hero__badge-card-inner">
+
+              <!-- FRONT FACE -->
+              <div class="hero__badge-face hero__badge-face--front">
+                <span class="hero__badge-slot" aria-hidden="true"></span>
+
+                <div class="hero__badge-header">
+                  <span class="hero__badge-id">ID · #001</span>
+                  <span class="hero__badge-status">
+                    <span class="hero__badge-pulse"></span>
+                    Available
+                  </span>
+                </div>
+
+                <div class="hero__badge-photo-wrap">
+                  <img class="hero__badge-photo" src="assets/josh-hero-avatar.jpg" alt="Josh Adesanwo (@buildwithjoshy)" width="220" height="220" />
+                </div>
+
+                <div class="hero__badge-info">
+                  <h2 class="hero__badge-name">
+                    Josh Adesanwo
+                    <svg class="hero__badge-check" width="16" height="16" viewBox="0 0 24 24" fill="#ff6a1a" aria-hidden="true">
+                      <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                  </h2>
+                  <p class="hero__badge-title">Social Media &amp; Content Strategist</p>
+                </div>
+
+                <div class="hero__badge-footer">
+                  <div class="hero__badge-barcode" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                  <span class="hero__badge-nfc" aria-hidden="true" title="Contactless Smart Pass">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M6 9a6 6 0 0 1 0 6M10 6a10 10 0 0 1 0 12M14 3a14 14 0 0 1 0 18"/></svg>
+                  </span>
+                </div>
+              </div>
+
+              <!-- BACK FACE (QR CODE) -->
+              <div class="hero__badge-face hero__badge-face--back">
+                <span class="hero__badge-slot" aria-hidden="true"></span>
+
+                <div class="hero__badge-header">
+                  <span class="hero__badge-id">ID · #001</span>
+                  <span class="hero__badge-status">
+                    <span class="hero__badge-pulse"></span>
+                    Available
+                  </span>
+                </div>
+
+                <div class="hero__badge-qr-wrap">
+                  <div class="hero__badge-qr-plate">
+                    <img class="hero__badge-qr-img" src="assets/qr-code.svg" alt="Scan QR code to connect with Josh (@buildwithjoshy)" width="150" height="150" />
+                  </div>
+                </div>
+
+                <div class="hero__badge-info">
+                  <h2 class="hero__badge-name">Scan to Connect</h2>
+                  <p class="hero__badge-handle">@buildwithjoshy</p>
+                </div>
+
+                <div class="hero__badge-footer">
+                  <div class="hero__badge-barcode" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                  <span class="hero__badge-nfc" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M6 9a6 6 0 0 1 0 6M10 6a10 10 0 0 1 0 12M14 3a14 14 0 0 1 0 18"/></svg>
+                  </span>
+                </div>
+              </div>
+
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <main>
+
+    <!-- ═══════════════════════════════════════════════ ABOUT ═ -->
     <section id="about" class="section--stripe" aria-labelledby="about-heading">
       <div class="wrap">
         <div class="about-grid">
-          <div class="about__photo" aria-hidden="true">About Preview</div>
+          <div class="about__photo">
+            <img src="assets/josh-portrait.jpg" alt="Joshua Adesanwo — Social Media &amp; Content Strategist" width="560" height="700" loading="lazy" />
+          </div>
           <div class="about__body">
             <span class="section-label">About</span>
-            <h2 id="about-heading">Social media manager &amp; content partner</h2>
-            <p>I plan, create, and manage social content so your brand shows up consistently—without you living in the apps 24/7.</p>
-            <p>From short-form hooks to monthly calendars and community replies, I focus on clarity, voice, and metrics that actually matter for your goals.</p>
-            <a class="btn btn--dark" href="#contact">Start a project</a>
+            <h2 id="about-heading">Social Media &amp; Content Strategist</h2>
+            <p>I work with businesses, organisations, and founders to develop content strategies that reflect their goals, communicate their expertise, and build a consistent presence on social media.</p>
+            <p>My work combines content strategy, social media management, copywriting, and short-form content — structured around what each brand needs to communicate and what its audience needs to understand. I focus on turning business objectives into content systems that work consistently across platforms.</p>
+            <a class="btn btn--dark" href="#contact">Work With Me</a>
           </div>
         </div>
-        <div class="about-points" aria-label="Why clients hire me">
+        <div class="about-points" aria-label="Core capabilities">
           <article class="about-point">
-            <h3>Strategy first</h3>
-            <p>Every content plan is tied to business outcomes, not vanity metrics.</p>
+            <h3>Content Strategy</h3>
+            <p>Content pillars, platform planning, monthly calendars, and campaign structure tied to business objectives.</p>
           </article>
           <article class="about-point">
-            <h3>Execution consistency</h3>
-            <p>Reliable posting systems and clear approval loops keep momentum high.</p>
+            <h3>Social Media Management</h3>
+            <p>Publishing, scheduling, community engagement, and content coordination across platforms.</p>
           </article>
           <article class="about-point">
-            <h3>Reporting that matters</h3>
-            <p>Simple monthly reporting with actions, wins, and next experiments.</p>
+            <h3>Analytics &amp; Optimisation</h3>
+            <p>Performance reviews, data-informed iteration, and refining content based on what the numbers show.</p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- ════════════════════════════════════════════ SERVICES ═ -->
     <section id="services" aria-labelledby="services-heading">
       <div class="wrap">
         <div class="section__intro">
           <span class="section-label">Services</span>
           <h2 id="services-heading">What I do</h2>
-          <p>Consistent presence, sharp creative, and systems you can sustain.</p>
+          <p>Structured services for businesses and founders who need strategic, consistent social media presence.</p>
         </div>
-        <div class="cards">
+        <div class="cards cards--five">
           <article class="card">
-            <h3>Content creation</h3>
-            <p>Posts, carousels, and short-form ideas aligned to your voice and goals.</p>
+            <h3>Content Strategy</h3>
+            <p>Content pillars, positioning, content calendars, campaign planning, and platform-specific strategy.</p>
           </article>
           <article class="card">
-            <h3>Social management</h3>
-            <p>Scheduling, engagement, and day-to-day care across your channels.</p>
+            <h3>Content Creation</h3>
+            <p>Carousels, static posts, short-form video concepts, hooks, captions, and educational content.</p>
           </article>
           <article class="card">
-            <h3>Strategy &amp; growth</h3>
-            <p>Positioning, pillars, and small experiments based on what the data says.</p>
+            <h3>Social Media Management</h3>
+            <p>Publishing, scheduling, community engagement, platform management, and content coordination.</p>
+          </article>
+          <article class="card">
+            <h3>Social Media Growth</h3>
+            <p>Audience growth, content optimisation, analytics, experimentation, and performance improvement.</p>
+          </article>
+          <article class="card">
+            <h3>Brand Communication</h3>
+            <p>Developing consistent messaging and maintaining a recognisable brand voice across platforms.</p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- ══════════════════════════════════════════════ RESULTS ═ -->
     <section class="proof" aria-labelledby="proof-heading">
       <div class="wrap">
         <h2 id="proof-heading" class="visually-hidden">Results</h2>
-        <div class="proof-split">
-          <p class="proof__stat">Helped brands reach <span>100k+</span> people</p>
-          <p class="proof__line">Worked across niches—from lifestyle to local business—with a focus on reach that turns into real conversations.</p>
+        <div class="proof-metrics">
+          <div class="proof-metric">
+            <span class="proof-metric__number">~25%</span>
+            <p class="proof-metric__label">Audience engagement increase for Fmr Agency in one month.</p>
+          </div>
+          <div class="proof-metric">
+            <span class="proof-metric__number">~35%</span>
+            <p class="proof-metric__label">Increase in job-post engagement through LinkedIn creatives for Fmr Agency.</p>
+          </div>
         </div>
+        <p class="proof__context">Experience across technology, consulting, financial services, marketing, and developer communities.</p>
       </div>
     </section>
 
+    <!-- ═══════════════════════════════════════════════ TOOLS ═ -->
     <section id="tools" class="section--stripe tools" aria-labelledby="tools-heading">
       <div class="wrap">
         <div class="section__intro">
           <span class="section-label">Tools</span>
-          <h2 id="tools-heading">Tools I use every day</h2>
-          <p>From planning to content production and distribution, these are the tools behind my workflow.</p>
+          <h2 id="tools-heading">Tools I use</h2>
+          <p>From planning and content production to publishing and analytics — the tools behind my workflow.</p>
         </div>
-        <div class="tools-cloud" aria-label="Social media marketing tools">
-          <div class="tool-bubble" aria-label="Notion"><img src="https://img.icons8.com/color/48/notion--v1.png" alt="Notion" /></div>
-          <div class="tool-bubble" aria-label="Canva"><img src="https://img.icons8.com/color/48/canva.png" alt="Canva" /></div>
-          <div class="tool-bubble" aria-label="CapCut"><img src="https://img.icons8.com/color/48/video-editing.png" alt="CapCut" /></div>
-          <div class="tool-bubble" aria-label="LinkedIn"><img src="https://img.icons8.com/color/48/linkedin.png" alt="LinkedIn" /></div>
-          <div class="tool-bubble" aria-label="Instagram"><img src="https://img.icons8.com/color/48/instagram-new--v1.png" alt="Instagram" /></div>
-          <div class="tool-bubble" aria-label="Google Docs"><img src="https://img.icons8.com/color/48/google-docs--v1.png" alt="Google Docs" /></div>
-          <div class="tool-bubble" aria-label="Google Sheets"><img src="https://img.icons8.com/color/48/google-sheets--v1.png" alt="Google Sheets" /></div>
-          <div class="tool-bubble" aria-label="TikTok"><img src="https://img.icons8.com/color/48/tiktok--v1.png" alt="TikTok" /></div>
-          <div class="tool-bubble" aria-label="Meta"><img src="https://img.icons8.com/color/48/meta.png" alt="Meta" /></div>
-          <div class="tool-bubble" aria-label="Buffer"><img src="https://img.icons8.com/color/48/buffer.png" alt="Buffer" /></div>
-          <div class="tool-bubble" aria-label="ChatGPT"><img src="https://img.icons8.com/color/48/chatgpt.png" alt="ChatGPT" /></div>
+        <div class="tools-cloud" aria-label="Social media and content tools">
+          <div class="tool-bubble" aria-label="Notion" title="Notion"><img src="https://img.icons8.com/color/96/notion--v1.png" alt="Notion" /></div>
+          <div class="tool-bubble" aria-label="Canva" title="Canva"><img src="https://img.icons8.com/color/96/canva.png" alt="Canva" /></div>
+          <div class="tool-bubble" aria-label="CapCut" title="CapCut"><img src="https://img.icons8.com/color/96/video-editing.png" alt="CapCut" /></div>
+          <div class="tool-bubble" aria-label="LinkedIn" title="LinkedIn"><img src="https://img.icons8.com/color/96/linkedin.png" alt="LinkedIn" /></div>
+          <div class="tool-bubble" aria-label="Instagram" title="Instagram"><img src="https://img.icons8.com/color/96/instagram-new--v1.png" alt="Instagram" /></div>
+          <div class="tool-bubble" aria-label="TikTok" title="TikTok"><img src="https://img.icons8.com/color/96/tiktok--v1.png" alt="TikTok" /></div>
+          <div class="tool-bubble" aria-label="X" title="X (Twitter)"><img src="https://img.icons8.com/ios-filled/96/ffffff/twitterx.png" alt="X" /></div>
+          <div class="tool-bubble" aria-label="Meta Business Suite" title="Meta Business Suite"><img src="https://img.icons8.com/color/96/meta.png" alt="Meta Business Suite" /></div>
+          <div class="tool-bubble" aria-label="Buffer" title="Buffer"><img src="https://img.icons8.com/color/96/buffer.png" alt="Buffer" /></div>
+          <div class="tool-bubble" aria-label="Google Docs" title="Google Docs"><img src="https://img.icons8.com/color/96/google-docs--v1.png" alt="Google Docs" /></div>
+          <div class="tool-bubble" aria-label="Google Sheets" title="Google Sheets"><img src="https://img.icons8.com/color/96/google-sheets--v1.png" alt="Google Sheets" /></div>
+          <div class="tool-bubble" aria-label="ChatGPT" title="ChatGPT"><img src="https://img.icons8.com/color/96/chatgpt.png" alt="ChatGPT" /></div>
         </div>
       </div>
     </section>
 
+    <!-- ═══════════════════════════════════════ CASE STUDIES ═ -->
     <section id="portfolio" class="section--stripe" aria-labelledby="portfolio-heading">
       <div class="wrap">
         <div class="section__intro">
           <span class="section-label">Work</span>
-          <h2 id="portfolio-heading">Selected projects</h2>
-          <p>Highlights from roles on my resume—real teams, real channels, metrics where I have them.</p>
+          <h2 id="portfolio-heading">Case Studies</h2>
+          <p>Selected work across business consulting, financial services, technology, and developer communities.</p>
         </div>
-        <div class="portfolio-grid">
-          <article class="portfolio-item">
-            <div class="portfolio-item__visual" aria-hidden="true">GDG</div>
+
+        <!-- ── PRIMARY CASE STUDIES ─────────────────────────── -->
+        <div class="portfolio-featured">
+
+          <!--
+            KALTECH CONSULTANCY
+            ─────────────────────────────────────────────────────
+            TO ADD REAL IMAGES: Replace the <div class="portfolio-placeholder">
+            block below with:
+              <img class="portfolio-item__img" src="images/portfolio/kaltech-main.jpg" alt="…" />
+            Or for multiple images:
+              <div class="portfolio-image-grid">
+                <img src="…" alt="…" />
+                <img src="…" alt="…" />
+              </div>
+          -->
+          <article class="portfolio-item portfolio-item--featured" id="case-kaltech">
+            <img
+              class="portfolio-item__img"
+              src="images/portfolio/kaltech-content-calendar.png"
+              alt="Kaltech Consultancy content calendar — monthly content planning with topics, content pillars, and platform distribution"
+              loading="lazy"
+            />
             <div class="portfolio-item__body">
-              <h3>Google Developer Groups on Campus</h3>
-              <p><strong>Social Media Co-lead</strong> (ongoing). I co-lead social for our chapter—events, announcements, and day-to-day community presence for student developers.</p>
+              <div class="portfolio-item__header">
+                <div class="portfolio-client-lockup">
+                  <span class="portfolio-brand-badge">
+                    <img src="images/logos/kaltech_logo.svg" alt="Kaltech Consultancy logo" />
+                  </span>
+                  <span class="portfolio-item__client">Kaltech Consultancy</span>
+                </div>
+                <span class="portfolio-role-badge">Social Media &amp; Content Strategist</span>
+              </div>
+              <h3>Kaltech Consultancy</h3>
+              <p class="portfolio-item__focus"><strong>Focus:</strong> Business consulting, technology, marketing, data analytics, and business education.</p>
+              <p>Developed and managed strategic social content designed to strengthen Kaltech Consultancy's online presence, communicate its expertise, educate its audience, and support brand awareness across multiple platforms.</p>
+              <div class="case-detail">
+                <p class="case-detail__label">What I worked on</p>
+                <ul class="case-list">
+                  <li>Monthly content calendars and content planning</li>
+                  <li>Educational and business-focused content</li>
+                  <li>Carousel posts and static graphics</li>
+                  <li>Short-form video concepts</li>
+                  <li>Marketing and data analytics content</li>
+                  <li>Technology-focused content</li>
+                  <li>Campaign planning and execution</li>
+                  <li>Platform-specific content: LinkedIn, Instagram, TikTok, X</li>
+                  <li>Copywriting and caption writing</li>
+                </ul>
+              </div>
+              <div class="case-tags">
+                <span class="case-tag">Content Strategy</span>
+                <span class="case-tag">Content Planning</span>
+                <span class="case-tag">LinkedIn</span>
+                <span class="case-tag">Instagram</span>
+                <span class="case-tag">TikTok</span>
+                <span class="case-tag">X</span>
+                <span class="case-tag">Copywriting</span>
+              </div>
             </div>
           </article>
-          <article class="portfolio-item">
-            <div class="portfolio-item__visual" aria-hidden="true">Fmr</div>
+
+          <!--
+            KB&K LEGACY SHIELD
+            ─────────────────────────────────────────────────────
+          -->
+          <article class="portfolio-item portfolio-item--featured" id="case-kbk">
+            <img
+              class="portfolio-item__img"
+              src="images/portfolio/kbk-content-calendar.png"
+              alt="KB&amp;K Legacy Shield content calendar — financial education content planning including reels, carousels, and static posts"
+              loading="lazy"
+            />
             <div class="portfolio-item__body">
-              <h3>Fmr Agency — campaigns &amp; analytics</h3>
-              <p><strong>Social Media Intern.</strong> Ran targeted campaigns and steady brand messaging that helped push <strong>audience engagement up ~25%</strong> in one month; reviewed tweet performance weekly to refine what we posted next.</p>
+              <div class="portfolio-item__header">
+                <div class="portfolio-client-lockup">
+                  <span class="portfolio-brand-badge">
+                    <img src="images/logos/kbk-logo-dark-CmgRLFHh.png" alt="KB&amp;K Legacy Shield logo" />
+                  </span>
+                  <span class="portfolio-item__client">KB&amp;K Legacy Shield</span>
+                </div>
+                <span class="portfolio-role-badge">Social Media &amp; Content Strategist</span>
+              </div>
+              <h3>KB&amp;K Legacy Shield</h3>
+              <p class="portfolio-item__focus"><strong>Focus:</strong> Financial education, insurance, wealth protection, and legacy planning.</p>
+              <p>Developed educational and awareness-driven social content that translated financial planning and insurance concepts into clear, accessible content for everyday audiences.</p>
+              <div class="case-examples">
+                <p class="case-examples__label">Content examples</p>
+                <p class="case-example-item">"The DIME Method Tells You Exactly How Much Life Insurance You Need"</p>
+                <p class="case-example-item">"The 3 Emergency Funds Every Family Needs"</p>
+                <p class="case-example-item">"Making Money Can Open the Door. But Keeping It Takes a Plan."</p>
+              </div>
+              <div class="case-tags">
+                <span class="case-tag">Content Strategy</span>
+                <span class="case-tag">Financial Education</span>
+                <span class="case-tag">Reels</span>
+                <span class="case-tag">Carousels</span>
+                <span class="case-tag">Copywriting</span>
+                <span class="case-tag">Social Media</span>
+              </div>
             </div>
           </article>
-          <article class="portfolio-item">
-            <div class="portfolio-item__visual" aria-hidden="true">Fmr</div>
+
+          <!--
+            PRODDLY
+            ─────────────────────────────────────────────────────
+          -->
+          <article class="portfolio-item portfolio-item--featured" id="case-proddly">
+            <img
+              class="portfolio-item__img"
+              src="images/portfolio/proddly-creative.jpg"
+              alt="Proddly product awareness and waitlist campaign creative"
+              loading="lazy"
+            />
             <div class="portfolio-item__body">
-              <h3>Fmr Agency — LinkedIn &amp; hiring content</h3>
-              <p>Worked with design and wider team on industry-focused posts and <strong>LinkedIn job creatives</strong> (Canva). Helped increase <strong>job post engagement ~35%</strong> and supported stronger visibility for roles.</p>
-            </div>
-          </article>
-          <article class="portfolio-item">
-            <div class="portfolio-item__visual" aria-hidden="true">Proddly</div>
-            <div class="portfolio-item__body">
+              <div class="portfolio-item__header">
+                <div class="portfolio-client-lockup">
+                  <span class="portfolio-brand-badge portfolio-brand-badge--dark">
+                    <img src="images/logos/proddly_logo.png" alt="Proddly logo" />
+                  </span>
+                  <span class="portfolio-item__client">Proddly</span>
+                </div>
+                <span class="portfolio-role-badge">Social Media Manager</span>
+              </div>
               <h3>Proddly</h3>
-              <p><strong>Social Media Manager.</strong> Led LinkedIn while the product was early: analytics-driven posting, on-brand Canva creative, and content aimed at growing the audience and <strong>early waitlist signups</strong>.</p>
+              <p>Managed LinkedIn content and social media activities for an early-stage technology product, developing educational and product-focused content to build awareness and support early waitlist growth.</p>
+              <div class="case-detail">
+                <p class="case-detail__label">What I worked on</p>
+                <ul class="case-list">
+                  <li>LinkedIn content strategy and management</li>
+                  <li>Content planning and scheduling</li>
+                  <li>Educational posts and product awareness content</li>
+                  <li>Canva graphic design for social posts</li>
+                  <li>Analytics review and optimisation</li>
+                  <li>Waitlist-focused campaigns</li>
+                </ul>
+              </div>
+              <div class="case-tags">
+                <span class="case-tag">LinkedIn Strategy</span>
+                <span class="case-tag">Content Creation</span>
+                <span class="case-tag">Canva</span>
+                <span class="case-tag">Analytics</span>
+                <span class="case-tag">Product Awareness</span>
+                <span class="case-tag">Waitlist Growth</span>
+              </div>
             </div>
           </article>
-          <article class="portfolio-item">
-            <div class="portfolio-item__visual" aria-hidden="true">Voice</div>
+        </div>
+
+        <!-- ── SUPPORTING EXPERIENCE ───────────────────────── -->
+        <div class="portfolio-supporting-header">
+          <span class="section-label">Additional Experience</span>
+        </div>
+        <div class="portfolio-supporting">
+
+          <!--
+            FMR AGENCY
+            ─────────────────────────────────────────────────────
+          -->
+          <article class="portfolio-item" id="case-fmr">
+            <div class="portfolio-brand-display" role="img" aria-label="Fmr Agency — client campaigns and LinkedIn job creatives">
+              <div class="portfolio-agency-content">
+                <span class="portfolio-agency-badge">Agency Experience</span>
+                <p class="portfolio-agency-title">B2B &amp; Client Growth</p>
+                <p class="portfolio-agency-sub">Targeted Campaigns · LinkedIn Creatives</p>
+              </div>
+            </div>
             <div class="portfolio-item__body">
-              <h3>Brand voice &amp; consistency</h3>
-              <p>Across Fmr Agency and Proddly I kept messaging and visuals aligned with each brand—so every channel felt like the same company, not one-off posts.</p>
+              <div class="portfolio-item__header">
+                <div class="portfolio-client-lockup">
+                  <span class="portfolio-brand-badge portfolio-brand-badge--dark">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff6a1a" stroke-width="2.2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  </span>
+                  <span class="portfolio-item__client">Fmr Agency</span>
+                </div>
+                <span class="portfolio-role-badge">Social Media Intern</span>
+              </div>
+              <h3>Fmr Agency</h3>
+              <p>Ran targeted campaigns and consistent brand messaging that helped push audience engagement up approximately 25% in one month. Worked with the design team on LinkedIn job creatives and industry-focused posts, helping increase job-post engagement by approximately 35%.</p>
+              <div class="case-results">
+                <div class="case-result-item">
+                  <span class="case-result__number">~25%</span>
+                  <span class="case-result__label">Audience engagement increase in one month</span>
+                </div>
+                <div class="case-result-item">
+                  <span class="case-result__number">~35%</span>
+                  <span class="case-result__label">Job-post engagement increase via LinkedIn creatives</span>
+                </div>
+              </div>
+              <div class="case-tags">
+                <span class="case-tag">Social Media</span>
+                <span class="case-tag">LinkedIn Creatives</span>
+                <span class="case-tag">Canva</span>
+                <span class="case-tag">Analytics</span>
+                <span class="case-tag">Campaigns</span>
+              </div>
             </div>
           </article>
-          <article class="portfolio-item">
-            <div class="portfolio-item__visual" aria-hidden="true">Content</div>
+
+          <!--
+            GDG ON CAMPUS LAUTECH / DEVFEST OGBOMOSO
+            ─────────────────────────────────────────────────────
+          -->
+          <article class="portfolio-item" id="case-gdg">
+            <img
+              class="portfolio-item__img"
+              src="images/portfolio/gdg-devfest.jpg"
+              alt="GDG DevFest Ogbomoso event promotion and Call for Speakers creative"
+              loading="lazy"
+            />
             <div class="portfolio-item__body">
-              <h3>Content that builds credibility</h3>
-              <p>Collaborated on articles and social pieces that sharpened profile visibility and trust—pairing copy with design so the story landed in the feed.</p>
+              <div class="portfolio-item__header">
+                <div class="portfolio-client-lockup">
+                  <span class="portfolio-brand-badge portfolio-brand-badge--dark">
+                    <img src="images/logos/gdg_logo.svg" alt="Google Developer Groups logo" />
+                  </span>
+                  <span class="portfolio-item__client">GDG On Campus LAUTECH</span>
+                </div>
+                <span class="portfolio-role-badge">Social Media Co-lead</span>
+              </div>
+              <h3>GDG On Campus LAUTECH &amp; DevFest Ogbomoso</h3>
+              <p>Co-led social media for the GDG On Campus LAUTECH chapter, managing event promotion, community announcements, and day-to-day content. Worked on DevFest Ogbomoso campaigns including countdown content, event-day coverage, and community engagement.</p>
+              <div class="case-detail">
+                <p class="case-detail__label">What I worked on</p>
+                <ul class="case-list">
+                  <li>Event promotion and announcements</li>
+                  <li>Countdown campaigns</li>
+                  <li>DevFest Ogbomoso social content</li>
+                  <li>Community engagement</li>
+                  <li>Event-day coverage</li>
+                  <li>Content planning for chapter events</li>
+                </ul>
+              </div>
+              <div class="case-tags">
+                <span class="case-tag">Event Promotion</span>
+                <span class="case-tag">Content Planning</span>
+                <span class="case-tag">Community</span>
+                <span class="case-tag">DevFest</span>
+              </div>
             </div>
           </article>
+
         </div>
       </div>
     </section>
 
-    <section id="testimonials" aria-labelledby="testimonials-heading">
+    <!-- ════════════════════════════════════ WHAT I BRING ═══ -->
+    <section id="testimonials" aria-labelledby="bring-heading">
       <div class="wrap">
         <div class="section__intro">
-          <span class="section-label">Social proof</span>
-          <h2 id="testimonials-heading">What clients say</h2>
-          <p>Feedback from teams I partnered with on strategy, content, and growth.</p>
+          <span class="section-label">Approach</span>
+          <h2 id="bring-heading">What I Bring</h2>
+          <p>The principles behind how I develop and execute content strategy for every brand I work with.</p>
         </div>
-        <div class="testimonial-grid">
-          <blockquote class="testimonial">
-            <p>“Clear strategy, zero fluff, and execution we could trust week after week.”</p>
-            <cite>Founder, wellness brand</cite>
-          </blockquote>
-          <blockquote class="testimonial">
-            <p>“Our DMs and qualified leads improved because the content finally matched our audience.”</p>
-            <cite>Marketing lead, B2B startup</cite>
-          </blockquote>
-          <blockquote class="testimonial">
-            <p>“The monthly reports were actionable and helped us make better content decisions fast.”</p>
-            <cite>Owner, local service business</cite>
-          </blockquote>
+        <div class="bring-grid">
+          <article class="bring-point">
+            <h3>Strategic Thinking</h3>
+            <p>Every content decision starts with the brand objective and audience — not trend-chasing or arbitrary posting schedules.</p>
+          </article>
+          <article class="bring-point">
+            <h3>Content Systems</h3>
+            <p>Structured content pillars and monthly calendars create the consistency that builds brand credibility over time.</p>
+          </article>
+          <article class="bring-point">
+            <h3>Platform Understanding</h3>
+            <p>Content is adapted to how people consume information on each platform — not copied and pasted across all channels.</p>
+          </article>
+          <article class="bring-point">
+            <h3>Clear Communication</h3>
+            <p>Complex business ideas are translated into simple, engaging content that the right audience can understand and act on.</p>
+          </article>
+          <article class="bring-point">
+            <h3>Creative Execution</h3>
+            <p>Strategy is supported by strong copy, well-designed visuals, carousels, and short-form video concepts.</p>
+          </article>
+          <article class="bring-point">
+            <h3>Data-Informed Optimisation</h3>
+            <p>Performance data informs what to repeat, improve, or change — so the content keeps getting better.</p>
+          </article>
         </div>
       </div>
     </section>
 
+    <!-- ═════════════════════════════════════════ CONTACT ═══ -->
     <section id="contact" class="form-section" aria-labelledby="contact-heading">
       <div class="wrap">
         <div class="section__intro">
           <span class="section-label">Contact</span>
-          <h2 id="contact-heading">Let’s talk</h2>
-          <p>Share your business and goals. I reply within 48 hours with next steps and fit.</p>
+          <h2 id="contact-heading">Let's talk</h2>
+          <p>Share your business and goals. I reply within 48 hours with next steps.</p>
         </div>
         <div class="form-card">
           <form name="smm-inquiry" method="POST" action="/thank-you.html" data-netlify="true" netlify netlify-honeypot="bot-field">
             <input type="hidden" name="form-name" value="smm-inquiry" />
+            <!-- Honeypot — visually hidden, keeps bots out -->
             <p class="honeypot">
-              <label>Don’t fill this out: <input name="bot-field" type="text" tabindex="-1" autocomplete="off" /></label>
+              <label>Leave this field empty: <input name="bot-field" type="text" tabindex="-1" autocomplete="off" /></label>
             </p>
             <div class="field">
               <label for="name">Name</label>
               <input id="name" name="name" type="text" required autocomplete="name" />
             </div>
             <div class="field">
-              <label for="business">Business</label>
-              <textarea id="business" name="business" required placeholder="Brand, niche, links"></textarea>
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" placeholder="your@email.com" />
+            </div>
+            <div class="field">
+              <label for="company">Company / Brand</label>
+              <input id="company" name="company" type="text" autocomplete="organization" placeholder="Your company or brand name" />
+            </div>
+            <div class="field">
+              <label for="needs">What do you need?</label>
+              <textarea id="needs" name="needs" required placeholder="Content strategy, social media management, content creation…"></textarea>
             </div>
             <div class="field field--needs">
-              <label for="needs">What do you need?</label>
-              <textarea id="needs" name="needs" required placeholder="Goals, platforms, timeline"></textarea>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me about your goals, platforms, and timeline."></textarea>
             </div>
             <button class="btn" type="submit">Send message</button>
-            <p class="form-note">Prefer email? hello@yourname.com · Available for retainer and project work.</p>
+            <p class="form-note">Available for retainer and project-based work.</p>
           </form>
         </div>
       </div>
     </section>
 
+    <!-- ══════════════════════════════════════ FINAL CTA ═══ -->
     <section class="final-cta" aria-labelledby="final-cta-heading">
       <div class="final-cta__band">
         <div class="wrap">
-          <h2 id="final-cta-heading">Let’s grow your brand</h2>
-          <p>If the fit is right, we’ll map a simple plan and next steps.</p>
+          <h2 id="final-cta-heading">Ready to build something together?</h2>
+          <p>If the fit is right, we'll map out a clear plan and next steps.</p>
           <div class="final-cta__actions">
-            <a class="btn" href="#contact">Get started</a>
-            <a class="btn btn--outline-light" href="resume.pdf" download>Download resume</a>
+            <a class="btn" href="#contact">Get in Touch</a>
+            <a class="btn btn--outline-light" href="resume.pdf" download>Download Resume</a>
           </div>
         </div>
       </div>
     </section>
+
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">Social media management</div>
+    <div class="wrap footer-wrap">
+      <p class="footer-copy">Social Media &amp; Content Strategist · Joshua Adesanwo</p>
+      <div class="footer-socials">
+        <a href="https://x.com/buildwithjoshy" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X (@buildwithjoshy)">Twitter / X</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://instagram.com/_buildwithjosh" target="_blank" rel="noopener noreferrer" aria-label="Instagram (@_buildwithjosh)">Instagram</a>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/joshua-adesanwo" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (Joshua Adesanwo)">LinkedIn</a>
+      </div>
+    </div>
   </footer>
   <script src="script.js"></script>
 </body>
