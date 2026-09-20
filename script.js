@@ -257,12 +257,38 @@
     });
   }
 
+  function initHeroWordRotator() {
+    var wordEl = document.getElementById("heroRotatorWord");
+    if (!wordEl) return;
+
+    var words = ["visible.", "credible.", "memorable."];
+    var currentIndex = 0;
+    var holdDuration = 2400;
+
+    function nextWord() {
+      wordEl.classList.remove("rotator-in");
+      wordEl.classList.add("rotator-out");
+
+      setTimeout(function () {
+        currentIndex = (currentIndex + 1) % words.length;
+        wordEl.textContent = words[currentIndex];
+        wordEl.classList.remove("rotator-out");
+        wordEl.classList.add("rotator-in");
+
+        setTimeout(nextWord, holdDuration);
+      }, 380);
+    }
+
+    setTimeout(nextWord, holdDuration);
+  }
+
   initHeaderScroll();
   initThemeToggle();
   initMobileMenu();
   initScrollReveal();
   initToolsScatter();
   initHeroCardInteractive();
+  initHeroWordRotator();
 
   var el = document.getElementById("hero-type");
   if (!el) return;
