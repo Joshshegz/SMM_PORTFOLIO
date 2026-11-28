@@ -53,17 +53,8 @@
       ".hero__card",
       "#about .about__photo",
       "#about .about__body",
-      "#about .about-point",
-      "#services .section__intro",
-      "#services .card",
-      ".proof .proof__stat",
-      ".proof .proof__line",
       "#portfolio .section__intro",
       "#portfolio .portfolio-item",
-      "#testimonials .section__intro",
-      "#testimonials .bring-point",
-      "#tools .section__intro",
-      "#tools .tool-bubble",
       "#contact .section__intro",
       "#contact .form-card",
       ".final-cta__band .wrap > h2",
@@ -79,11 +70,7 @@
     });
 
     var staggerGroups = [
-      document.querySelectorAll("#services .card"),
-      document.querySelectorAll("#portfolio .portfolio-item"),
-      document.querySelectorAll("#tools .tool-bubble"),
-      document.querySelectorAll("#testimonials .bring-point"),
-      document.querySelectorAll("#about .about-point")
+      document.querySelectorAll("#portfolio .portfolio-item")
     ];
 
     staggerGroups.forEach(function (group) {
@@ -116,61 +103,6 @@
 
     revealNodes.forEach(function (node) {
       observer.observe(node);
-    });
-  }
-
-  function initToolsScatter() {
-    var cloud = document.querySelector(".tools-cloud");
-    if (!cloud) return;
-
-    var bubbles = cloud.querySelectorAll(".tool-bubble");
-    if (!bubbles.length) return;
-    if (prefersReducedMotion) return;
-    if (window.matchMedia && !window.matchMedia("(hover: hover)").matches) return;
-
-    bubbles.forEach(function (bubble, index) {
-      var seedX = ((index % 4) - 1.5) * 0.6;
-      var seedY = ((index % 3) - 1) * 0.6;
-      bubble.dataset.seedX = String(seedX);
-      bubble.dataset.seedY = String(seedY);
-    });
-
-    function scatter(clientX, clientY) {
-      bubbles.forEach(function (bubble) {
-        var rect = bubble.getBoundingClientRect();
-        var bx = rect.left + rect.width / 2;
-        var by = rect.top + rect.height / 2;
-        var dx = bx - clientX;
-        var dy = by - clientY;
-        var dist = Math.hypot(dx, dy) || 0.001;
-        var radius = 180;
-        var force = Math.max(0, (radius - dist) / radius);
-        var push = force * 26;
-        var ux = dx / dist;
-        var uy = dy / dist;
-        var seedX = parseFloat(bubble.dataset.seedX || "0");
-        var seedY = parseFloat(bubble.dataset.seedY || "0");
-        var tx = ux * push + seedX;
-        var ty = uy * push + seedY;
-        bubble.style.transform = "translate(" + tx.toFixed(2) + "px, " + ty.toFixed(2) + "px)";
-      });
-    }
-
-    cloud.addEventListener("pointerenter", function (event) {
-      cloud.classList.add("is-scatter");
-      scatter(event.clientX, event.clientY);
-    });
-
-    cloud.addEventListener("pointermove", function (event) {
-      if (!cloud.classList.contains("is-scatter")) return;
-      scatter(event.clientX, event.clientY);
-    });
-
-    cloud.addEventListener("pointerleave", function () {
-      cloud.classList.remove("is-scatter");
-      bubbles.forEach(function (bubble) {
-        bubble.style.transform = "";
-      });
     });
   }
 
@@ -259,7 +191,7 @@
 
   function initHeroWordRotator() {
     var wordEl = document.getElementById("heroRotatorWord");
-    if (!wordEl) return;
+    if (!wordEl || prefersReducedMotion) return;
 
     var words = ["visible.", "credible.", "memorable."];
     var currentIndex = 0;
@@ -286,58 +218,6 @@
   initThemeToggle();
   initMobileMenu();
   initScrollReveal();
-  initToolsScatter();
   initHeroCardInteractive();
   initHeroWordRotator();
-
-  var el = document.getElementById("hero-type");
-  if (!el) return;
-
-  var lines = [
-    "Social Media & Content Strategist",
-    "Content strategy for business brands",
-    "Building content systems that work",
-    "LinkedIn · Instagram · TikTok · X",
-    "Strategy. Execution. Results."
-  ];
-
-  var typeMs = 32;
-  var deleteMs = 18;
-  var holdMs = 2000;
-  var betweenMs = 100;
-
-  if (prefersReducedMotion) {
-    el.textContent = lines[0];
-    return;
-  }
-
-  var i = 0;
-  var j = 0;
-  var deleting = false;
-
-  function step() {
-    var line = lines[i];
-    if (!deleting) {
-      if (j < line.length) {
-        j += 1;
-        el.textContent = line.slice(0, j);
-        setTimeout(step, typeMs);
-      } else {
-        setTimeout(function () {
-          deleting = true;
-          step();
-        }, holdMs);
-      }
-    } else if (j > 0) {
-      j -= 1;
-      el.textContent = line.slice(0, j);
-      setTimeout(step, deleteMs);
-    } else {
-      deleting = false;
-      i = (i + 1) % lines.length;
-      setTimeout(step, betweenMs);
-    }
-  }
-
-  step();
 })();

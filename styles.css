@@ -1812,6 +1812,139 @@ section { padding-block: var(--section-y); }
 
 .portfolio-item__body p { font-size: 0.92rem; margin: 0; }
 
+.selected-work {
+  display: grid;
+  gap: clamp(1rem, 3vw, 2rem);
+}
+
+.project-case {
+  padding: clamp(1rem, 4vw, 2.25rem);
+}
+
+.project-case .project-case__meta {
+  font-size: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+.project-case__grid {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--card-border);
+}
+
+.project-case__story,
+.project-case__evidence {
+  display: grid;
+  align-content: start;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.project-case h4 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.project-case__story h4 {
+  margin-bottom: 0.3rem;
+}
+
+.project-case__story p,
+.project-case__story ul {
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.project-case__story ul {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+  color: var(--text-soft);
+}
+
+.project-case__story li + li {
+  margin-top: 0.35rem;
+}
+
+.project-case__evidence figure {
+  margin: 0;
+}
+
+.project-case__comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.project-case__evidence .project-case__comparison img {
+  aspect-ratio: 1;
+  object-fit: contain;
+}
+
+#case-kaltech .project-case__comparison img {
+  aspect-ratio: 4 / 5;
+}
+
+.project-case__video-evidence {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--card-border);
+}
+
+.project-case__clips {
+  display: grid;
+  grid-template-columns: minmax(0, 20rem);
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.project-case__clips video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #111;
+}
+
+@media (min-width: 700px) {
+  .project-case__clips {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.project-case__evidence a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.project-case__evidence figure a {
+  display: block;
+}
+
+.project-case__evidence img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.project-case__evidence figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.875rem;
+  color: var(--text-soft);
+}
+
+@media (min-width: 760px) {
+  .project-case__grid {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: clamp(1.5rem, 5vw, 3.5rem);
+  }
+}
+
 .testimonial-grid {
   display: grid;
   gap: 1rem;
